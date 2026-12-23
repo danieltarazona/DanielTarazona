@@ -14,7 +14,10 @@ Swift · SDK integration · App modernization · Performance · Rust · C/C++
 
 I help teams modernize applications, integrate SDKs and systems, and diagnose technical issues. My work spans iOS, software architecture, web development, and computational design.
 
-- **Mobile engineering:** retail membership and analytics integrations, banking and payment applications.
+- **Mobile engineering:** lululemon retail and membership modernization (Endava, 2022–2025), secure banking at Itaú Uruguay, white-label payment SDKs at Transcard, and accessibility and automated testing at Credit Sesame.
+- **Systems engineering:** Linux-to-macOS migration for real-time multimedia software; C/C++, Python and media frameworks.
+- **Social technology:** Swiftli coworking community mobile app (2019), using iOS and React Native.
+- **Technical leadership:** mobile engineering community founder/leader and two-time Endava Innovation Week winner (Weardrop Widget and RealityKit AR concept).
 - **Open-source engineering:** [OpenParsec PR #41](https://github.com/NearFrame/OpenParsec/pull/41) — iOS/iPadOS interface improvements, adjustable refresh rates and Spanish keyboard interaction; credited in [release 1.4.0](https://github.com/NearFrame/OpenParsec/releases/tag/1.4.0).
 - **Computational design:** [Lion / Grasshopper](https://www.grasshopper3d.com/group/lion) — parametric and architectural modeling.
 - **Consulting inquiries:** [View my services](https://www.linkedin.com/services/page/140407331919964291/) or [visit my consulting page](https://danieltarazona.com/services/consulting).
