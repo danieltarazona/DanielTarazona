@@ -1,5 +1,28 @@
 <div align="center">
 
+# Daniel Tarazona · DATA
+
+**Senior iOS Engineer | IT Consulting & Software Architecture**
+
+Swift · SDK integration · App modernization · Performance · Rust · C/C++
+
+[LinkedIn](https://www.linkedin.com/in/danieltarazona) · [Consulting services on LinkedIn](https://www.linkedin.com/services/page/140407331919964291/) · [Professional website](https://danieltarazona.com/home)
+
+</div>
+
+## Selected work and services
+
+I help teams modernize applications, integrate SDKs and systems, and diagnose technical issues. My work spans iOS, software architecture, web development, and computational design.
+
+- **Mobile engineering:** retail membership and analytics integrations, banking and payment applications.
+- **Open-source engineering:** [OpenParsec PR #41](https://github.com/NearFrame/OpenParsec/pull/41) — iOS/iPadOS interface improvements, adjustable refresh rates and Spanish keyboard interaction; credited in [release 1.4.0](https://github.com/NearFrame/OpenParsec/releases/tag/1.4.0).
+- **Computational design:** [Lion / Grasshopper](https://www.grasshopper3d.com/group/lion) — parametric and architectural modeling.
+- **Consulting inquiries:** [View my services](https://www.linkedin.com/services/page/140407331919964291/) or [visit my consulting page](https://danieltarazona.com/services/consulting).
+
+---
+
+<div align="center">
+
 ```
 +─────────────────────────────────────────────────────────────+
 │  + + + + + + + ######     #    #######    #    + + + + + +  │
