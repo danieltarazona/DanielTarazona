@@ -18,7 +18,6 @@ I help teams modernize applications, integrate SDKs and systems, and diagnose te
 - **Systems engineering:** Linux-to-macOS migration for real-time multimedia software; C/C++, Python and media frameworks.
 - **Social technology:** Swiftli coworking community mobile app (2019), using iOS and React Native.
 - **Technical leadership:** mobile engineering community founder/leader and two-time Endava Innovation Week winner (Weardrop Widget and RealityKit AR concept).
-- **Open-source engineering:** [OpenParsec PR #41](https://github.com/NearFrame/OpenParsec/pull/41) — iOS/iPadOS interface improvements, adjustable refresh rates and Spanish keyboard interaction; credited in [release 1.4.0](https://github.com/NearFrame/OpenParsec/releases/tag/1.4.0).
 - **Computational design:** [Lion / Grasshopper](https://www.grasshopper3d.com/group/lion) — parametric and architectural modeling.
 - **Consulting inquiries:** [View my services](https://www.linkedin.com/services/page/140407331919964291/) or [visit my consulting page](https://danieltarazona.com/services/consulting).
 
@@ -331,32 +330,10 @@ I architect **data streams** and **component networks**. My approach to software
 
 <div align="center">
 
-### Latest: OpenParsec iOS/iPadOS Full Compatibility
-
-[![OpenParsec PR](https://img.shields.io/badge/PR%20%2341-MERGED-00FFFF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hugeBlack/OpenParsec/pull/41)
-
-</div>
-
-```
-+·································································+
-·                                                                 ·
-·   ◈ Full iOS & iPadOS compatibility with ProMotion support      ·
-·   ◈ Proper Apple keyboard layouts                               ·
-·   ◈ Optimized UI interactions                                   ·
-·   ◈ Faster and more precise gesture and mouse performance       ·
-·   ◈ Full Spanish keyboard support                               ·
-·   ◈ Yes, you can play Unity games.                              ·
-·                                                                 ·
-+·································································+
-```
-
-<div align="center">
-
 ### Contribution Grid
 
 | REPOSITORY | CONTRIBUTION | STATUS |
 |:---|:---|:---:|
-| [hugeBlack/OpenParsec](https://github.com/hugeBlack/OpenParsec/pull/41) | Full iOS/iPadOS + ProMotion + Spanish KB | 🟢 MERGED |
 | [jmorton06/Lumos](https://github.com/jmorton06/Lumos) | iOS features for game engine | MERGED |
 | [libsdl-org/SDL](https://github.com/libsdl-org/SDL) | Xcode and iOS contributions | MERGED |
 | [raysan5/raylib](https://github.com/raysan5/raylib) | C and iOS support | MERGED |
